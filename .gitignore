@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+venv/
+
+# Telethon session files (secrets)
+*.session
+*.session-journal
+
+# Media files
+*.mp4
+*.mkv
+*.zip
+
+# Text / login files
+login.txt
+*.txt
+
+# Jupyter notebooks
+*.ipynb
+
+# Config and environment (contains secrets)
+config.py
+.env
+
+# Logs
+*.log
